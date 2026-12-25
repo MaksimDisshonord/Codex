@@ -2,6 +2,7 @@ import speech_recognition
 import speech_recognition as sr
 import pyaudio
 import command
+import actions
 
 recognition = sr.Recognizer() # создание распознавателя
 mic = speech_recognition.Microphone() # создание объекта микрофона
@@ -21,7 +22,8 @@ with mic as source: # открытие микрофона для работы
             for command_item in command.commands:  #перебор всех зарегистрированных команд
                 for phrases in command_item["phrases"]: #перебор вариантов фраз для каждой команды
                     if phrases in result: #проверка наличия фразы в распознанном тексте
-                        print("Команда найдена")
+                        if command_item["name"] in actions.actions: #проверка наличия команды в словаре
+                            actions.actions[command_item["name"]]() #получение и вызов соответствующей функции
 
         except sr.UnknownValueError:
             print("Речь не распознана")
