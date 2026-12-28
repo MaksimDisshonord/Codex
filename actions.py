@@ -8,9 +8,21 @@ def time():
 def notepad():
     subprocess.Popen(["notepad.exe"])
 
+def browser():
+    subprocess.Popen([
+        r"C:\Program Files\Mozilla Firefox\firefox.exe"
+    ])
+
+def steam():
+    subprocess.Popen([
+        r"D:\Client\steam.exe"
+    ])
+
 actions = {
     'time': time,
-    'notepad': notepad
+    'notepad': notepad,
+    'browser': browser,
+    'steam': steam
 }
 
 
