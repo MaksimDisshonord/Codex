@@ -23,7 +23,7 @@ with mic as source: # открытие микрофона для работы
                 for phrases in command_item["phrases"]: #перебор вариантов фраз для каждой команды
                     if phrases in result: #проверка наличия фразы в распознанном тексте
                         if command_item["name"] in actions.actions: #проверка наличия команды в словаре
-                            actions.actions[command_item["name"]]() #получение и вызов соответствующей функции
+                            actions.actions[command_item["name"]](result) #получение и вызов соответствующей функции
 
         except sr.UnknownValueError:
             print("Речь не распознана")

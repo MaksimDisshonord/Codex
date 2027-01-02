@@ -5,7 +5,8 @@ commands = [
             "который час",
             "сколько времени",
             "сколько сейчас времени",
-            "скажи время"
+            "скажи время",
+            "сколько время"
         ]
     },
     {
@@ -19,15 +20,40 @@ commands = [
         "name": "browser",
         "phrases": [
             "открой браузер",
-            "включи браузер"
-            "открой фаерфокс"
+            "включи браузер",
+            "открой firefox"
         ]
     },
 {
         "name": "steam",
         "phrases": [
             "открой steam",
-            "включи steam"
+            "включи steam",
+            "запусти steam"
         ]
     },
+{
+        "name": "telegram",
+        "phrases": [
+            "открой telegram",
+            "включи telegram",
+            "запусти telegram"
+        ]
+    },
+{
+        "name": "discord",
+        "phrases": [
+            "открой discord",
+            "включи discord",
+            "запусти discord"
+        ]
+    },
+{
+        "name": "volume_mute",
+        "phrases": [
+            "включи звук",
+            "выключи звук"
+        ]
+    }
+
 ]
